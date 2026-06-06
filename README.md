@@ -21,4 +21,4 @@ This repository contains a code sample for pulling data from SENTINEL-2 and gene
 
 
 ## Sample Area of Interest
-- Alligator River National Wildlife Refuge is a park on the Albermarle-Pamlico peninsula with high rates of tree mortality that is currently being investigated
+- Alligator River National Wildlife Refuge is a park on the Albemarle-Pamlico peninsula with high rates of tree mortality that is currently being investigated
